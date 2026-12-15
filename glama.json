@@ -1,0 +1,9 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/connector.json",
+  "id": "ai.file2markdown/file2markdown",
+  "name": "file2markdown",
+  "url": "https://mcp.file2markdown.ai/mcp",
+  "transport": "streamable-http",
+  "maintainers": ["Robinhill85"],
+  "website": "https://www.file2markdown.ai/mcp"
+}

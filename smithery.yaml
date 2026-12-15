@@ -1,0 +1,13 @@
+runtime: "external"
+type: "http"
+url: "https://mcp.file2markdown.ai/mcp"
+configSchema:
+  type: "object"
+  required: []
+  properties:
+    apiKey:
+      type: "string"
+      title: "Pro API Key (optional)"
+      description: "Optional file2markdown Pro key (starts with f2m_). Leave blank for 5 free conversions/day per network."
+headerMapping:
+  Authorization: "Bearer {{apiKey}}"
